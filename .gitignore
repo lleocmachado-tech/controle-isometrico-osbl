@@ -1,0 +1,9 @@
+# HTMLs pesados (~99 MB, PDFs embutidos em base64): ficam so no disco.
+# Serao substituidos pela versao leve, que le os PDFs por link.
+app/relatorio_isometricos.html
+backups/
+rascunhos/
+
+# lixo do Windows
+desktop.ini
+Thumbs.db
