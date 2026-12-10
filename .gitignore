@@ -7,3 +7,9 @@ rascunhos/
 # lixo do Windows
 desktop.ini
 Thumbs.db
+
+# app leve: tem a config do Firebase (login anonimo + banco). NUNCA publicar em repo publico.
+app/relatorio_isometricos_leve.html
+
+# script da planilha: contem a API key do Firebase. NUNCA publicar em repo publico.
+apps-script/
